@@ -21,7 +21,7 @@ writing the result only when the work actually finishes.
 
 Security: the command set is a FIXED whitelist. There is no eval/exec of caller
 strings; `set`/`get` only touch existing DearPyGui widget tags. The mailbox is
-local to the workspace. (See CLAUDE.md.)
+local to the workspace. (See AGENTS.md.)
 """
 
 import json

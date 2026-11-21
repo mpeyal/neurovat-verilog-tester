@@ -27,7 +27,7 @@ results/*.png
 results/*.csv
 # live model-list cache (refetched from the providers on demand)
 results/model_cache.json
-# debug logs from the run-and-drive workflow in CLAUDE.md (app_run.log etc.)
+# debug logs from the run-and-drive workflow in AGENTS.md (app_run.log etc.)
 results/*.log
 results/session_log.txt
 

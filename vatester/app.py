@@ -3696,7 +3696,7 @@ class App(PlotInteractionMixin, NetworkVisualizationMixin, NetworkDataMixin,
         """Poll the workspace .va files (~1 s) and rescan when a file is added,
         removed or edited, so a new model shows up - and the build-a-twin prompt
         appears - without Rescan or restart.  Only parses .va text; never
-        imports or runs twins/ code (CLAUDE.md security rule 4)."""
+        imports or runs twins/ code (AGENTS.md security rule 4)."""
         self._va_watch_tick += 1
         if self._va_watch_tick % 60 != 0 or self._va_sig is None:
             return
@@ -3712,7 +3712,7 @@ class App(PlotInteractionMixin, NetworkVisualizationMixin, NetworkDataMixin,
     def _twin_file_mtimes(self):
         """{normcased path: mtime} of the twins/*.py files the loader would
         import (same filter as twin_loader: *.py, not starting with '_').
-        Only stats the files - never imports them (CLAUDE.md security rule 4)."""
+        Only stats the files - never imports them (AGENTS.md security rule 4)."""
         out = {}
         tdir = os.path.join(self.workdir, "twins")
         try:

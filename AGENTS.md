@@ -1,4 +1,4 @@
-# CLAUDE.md — NeuroVAT
+# AGENTS.md — NeuroVAT
 
 Guidance for working in this repo. **Read the Security section before touching
 `vatester/agent.py`, `vatester/virtuoso.py`, `vatester/datasets.py`, or the
